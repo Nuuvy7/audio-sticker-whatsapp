@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audio Sticker Lokal</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main>
+  <h1>Audio Sticker Lokal</h1>
+  <p class="muted">Semua proses di mesin ini. Tanpa upload, tanpa watermark, tanpa CDN.</p>
+
+  <label>File audio / video<input id="media" type="file" accept="audio/*,video/*"></label>
+  <label>Cover (opsional)<input id="cover" type="file" accept="image/*"></label>
+  <div class="row">
+    <label>Mulai (detik)<input id="start" type="number" min="0" max="600" step="0.1" value="0"></label>
+    <label>Durasi (detik)<input id="duration" type="number" min="0.4" max="10" step="0.1" value="5"></label>
+  </div>
+  <label>Nama sticker<input id="name" type="text" value="Sticker Lokal"></label>
+
+  <div class="actions">
+    <button id="generate">Generate</button>
+    <button id="send" disabled>Send to WhatsApp</button>
+  </div>
+
+  <p id="ext-status" class="muted">Cek ekstensi…</p>
+  <p id="status" class="muted"></p>
+
+  <div id="preview" hidden>
+    <img id="webp" alt="sticker preview">
+    <audio id="ogg" controls></audio>
+  </div>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
